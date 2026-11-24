@@ -1,3 +1,12 @@
+# as-test262
+
+Ansible Messenger — набор тестов совместимости ECMAScript.
+
+> [!NOTE]
+> **Происхождение кода.** Форк [tc39/test262](https://github.com/tc39/test262), который сопровождает проект Ansible Messenger. Сведения об авторах и лицензиях приведены в исходной документации.
+
+## Документация исходного проекта
+
 ## Test262: ECMAScript Test Suite ([ECMA TR/104](http://ecma-international.org/publications/techreports/E-TR-104.htm))
 
 
